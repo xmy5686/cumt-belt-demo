@@ -1,0 +1,423 @@
+{\rtf1\ansi\ansicpg936\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;\red24\green24\blue24;\red239\green236\blue236;}
+{\*\expandedcolortbl;;\cssrgb\c12157\c12157\c12157;\cssrgb\c94902\c94118\c94118;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs34 \AppleTypeServices\AppleTypeServicesF65539 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \'93evice: mps\
+AMP enabled: False\
+Train samples: 3936 | Val samples: 900\
+Class mapping: \{'Normal': 0, 'Gangue': 1, 'Anchor': 2\}\
+Epoch [1] Batch [20/123] Ltotal: 1.0873 | Ltask: 0.9510 | Ldecouple: 1.3630\
+Epoch [1] Batch [40/123] Ltotal: 0.9841 | Ltask: 0.8685 | Ldecouple: 1.1561\
+Epoch [1] Batch [60/123] Ltotal: 0.8976 | Ltask: 0.7910 | Ldecouple: 1.0655\
+Epoch [1] Batch [80/123] Ltotal: 0.8380 | Ltask: 0.7375 | Ldecouple: 1.0057\
+Epoch [1] Batch [100/123] Ltotal: 0.7978 | Ltask: 0.7013 | Ldecouple: 0.9643\
+Epoch [1] Batch [120/123] Ltotal: 0.7586 | Ltask: 0.6651 | Ldecouple: 0.9345\
+Epoch [1/100] LR: 0.00029993 | Train Acc: 0.7353 | Ltotal: 0.7543 | Ltask: 0.6613 | Ldecouple: 0.9300\
+Val Accuracy: 0.7322\
+\'a0 Normal | Precision: 0.9314 | Recall: 0.9500\
+\'a0 Gangue | Precision: 0.5591 | Recall: 0.9300\
+\'a0 Anchor | Precision: 1.0000 | Recall: 0.3167\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.7322\
+Epoch [2] Batch [20/123] Ltotal: 0.5478 | Ltask: 0.4717 | Ldecouple: 0.7609\
+Epoch [2] Batch [40/123] Ltotal: 0.5592 | Ltask: 0.4830 | Ldecouple: 0.7616\
+Epoch [2] Batch [60/123] Ltotal: 0.5531 | Ltask: 0.4765 | Ldecouple: 0.7658\
+Epoch [2] Batch [80/123] Ltotal: 0.5404 | Ltask: 0.4643 | Ldecouple: 0.7618\
+Epoch [2] Batch [100/123] Ltotal: 0.5300 | Ltask: 0.4540 | Ldecouple: 0.7601\
+Epoch [2] Batch [120/123] Ltotal: 0.5258 | Ltask: 0.4498 | Ldecouple: 0.7597\
+Epoch [2/100] LR: 0.00029970 | Train Acc: 0.8465 | Ltotal: 0.5267 | Ltask: 0.4507 | Ldecouple: 0.7602\
+Val Accuracy: 0.7256\
+\'a0 Normal | Precision: 0.9423 | Recall: 0.8167\
+\'a0 Gangue | Precision: 0.5515 | Recall: 0.9467\
+\'a0 Anchor | Precision: 0.9920 | Recall: 0.4133\
+Epoch [3] Batch [20/123] Ltotal: 0.4928 | Ltask: 0.4157 | Ldecouple: 0.7707\
+Epoch [3] Batch [40/123] Ltotal: 0.5019 | Ltask: 0.4246 | Ldecouple: 0.7731\
+Epoch [3] Batch [60/123] Ltotal: 0.5046 | Ltask: 0.4272 | Ldecouple: 0.7740\
+Epoch [3] Batch [80/123] Ltotal: 0.4889 | Ltask: 0.4119 | Ldecouple: 0.7699\
+Epoch [3] Batch [100/123] Ltotal: 0.4865 | Ltask: 0.4095 | Ldecouple: 0.7694\
+Epoch [3] Batch [120/123] Ltotal: 0.4841 | Ltask: 0.4074 | Ldecouple: 0.7668\
+Epoch [3/100] LR: 0.00029934 | Train Acc: 0.8651 | Ltotal: 0.4840 | Ltask: 0.4074 | Ldecouple: 0.7663\
+Val Accuracy: 0.7556\
+\'a0 Normal | Precision: 0.9309 | Recall: 0.9433\
+\'a0 Gangue | Precision: 0.5837 | Recall: 0.9300\
+\'a0 Anchor | Precision: 1.0000 | Recall: 0.3933\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.7556\
+Epoch [4] Batch [20/123] Ltotal: 0.4791 | Ltask: 0.4033 | Ldecouple: 0.7580\
+Epoch [4] Batch [40/123] Ltotal: 0.4536 | Ltask: 0.3780 | Ldecouple: 0.7563\
+Epoch [4] Batch [60/123] Ltotal: 0.4565 | Ltask: 0.3811 | Ldecouple: 0.7540\
+Epoch [4] Batch [80/123] Ltotal: 0.4590 | Ltask: 0.3838 | Ldecouple: 0.7518\
+Epoch [4] Batch [100/123] Ltotal: 0.4578 | Ltask: 0.3824 | Ldecouple: 0.7549\
+Epoch [4] Batch [120/123] Ltotal: 0.4543 | Ltask: 0.3786 | Ldecouple: 0.7570\
+Epoch [4/100] LR: 0.00029882 | Train Acc: 0.8664 | Ltotal: 0.4498 | Ltask: 0.3742 | Ldecouple: 0.7563\
+Val Accuracy: 0.7622\
+\'a0 Normal | Precision: 0.9256 | Recall: 0.9533\
+\'a0 Gangue | Precision: 0.5944 | Recall: 0.9233\
+\'a0 Anchor | Precision: 0.9840 | Recall: 0.4100\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.7622\
+Epoch [5] Batch [20/123] Ltotal: 0.4028 | Ltask: 0.3272 | Ldecouple: 0.7564\
+Epoch [5] Batch [40/123] Ltotal: 0.4094 | Ltask: 0.3340 | Ldecouple: 0.7546\
+Epoch [5] Batch [60/123] Ltotal: 0.4253 | Ltask: 0.3500 | Ldecouple: 0.7531\
+Epoch [5] Batch [80/123] Ltotal: 0.4296 | Ltask: 0.3539 | Ldecouple: 0.7571\
+Epoch [5] Batch [100/123] Ltotal: 0.4276 | Ltask: 0.3519 | Ldecouple: 0.7568\
+Epoch [5] Batch [120/123] Ltotal: 0.4233 | Ltask: 0.3474 | Ldecouple: 0.7590\
+Epoch [5/100] LR: 0.00029816 | Train Acc: 0.8808 | Ltotal: 0.4233 | Ltask: 0.3474 | Ldecouple: 0.7594\
+Val Accuracy: 0.8456\
+\'a0 Normal | Precision: 0.7596 | Recall: 0.9900\
+\'a0 Gangue | Precision: 0.9298 | Recall: 0.7067\
+\'a0 Anchor | Precision: 0.8968 | Recall: 0.8400\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.8456\
+Epoch [6] Batch [20/123] Ltotal: 0.3949 | Ltask: 0.3191 | Ldecouple: 0.7572\
+Epoch [6] Batch [40/123] Ltotal: 0.4021 | Ltask: 0.3250 | Ldecouple: 0.7710\
+Epoch [6] Batch [60/123] Ltotal: 0.3879 | Ltask: 0.3113 | Ldecouple: 0.7659\
+Epoch [6] Batch [80/123] Ltotal: 0.4048 | Ltask: 0.3286 | Ldecouple: 0.7622\
+Epoch [6] Batch [100/123] Ltotal: 0.4082 | Ltask: 0.3322 | Ldecouple: 0.7602\
+Epoch [6] Batch [120/123] Ltotal: 0.4121 | Ltask: 0.3361 | Ldecouple: 0.7599\
+Epoch [6/100] LR: 0.00029735 | Train Acc: 0.8880 | Ltotal: 0.4107 | Ltask: 0.3347 | Ldecouple: 0.7600\
+Val Accuracy: 0.8389\
+\'a0 Normal | Precision: 0.9260 | Recall: 0.9600\
+\'a0 Gangue | Precision: 0.7060 | Recall: 0.8967\
+\'a0 Anchor | Precision: 0.9519 | Recall: 0.6600\
+Epoch [7] Batch [20/123] Ltotal: 0.3929 | Ltask: 0.3180 | Ldecouple: 0.7487\
+Epoch [7] Batch [40/123] Ltotal: 0.3835 | Ltask: 0.3087 | Ldecouple: 0.7486\
+Epoch [7] Batch [60/123] Ltotal: 0.3911 | Ltask: 0.3164 | Ldecouple: 0.7471\
+Epoch [7] Batch [80/123] Ltotal: 0.4024 | Ltask: 0.3277 | Ldecouple: 0.7471\
+Epoch [7] Batch [100/123] Ltotal: 0.4002 | Ltask: 0.3256 | Ldecouple: 0.7466\
+Epoch [7] Batch [120/123] Ltotal: 0.3964 | Ltask: 0.3218 | Ldecouple: 0.7453\
+Epoch [7/100] LR: 0.00029640 | Train Acc: 0.8890 | Ltotal: 0.3966 | Ltask: 0.3221 | Ldecouple: 0.7449\
+Val Accuracy: 0.8500\
+\'a0 Normal | Precision: 0.9253 | Recall: 0.9500\
+\'a0 Gangue | Precision: 0.7643 | Recall: 0.8000\
+\'a0 Anchor | Precision: 0.8633 | Recall: 0.8000\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.8500\
+Epoch [8] Batch [20/123] Ltotal: 0.3986 | Ltask: 0.3241 | Ldecouple: 0.7441\
+Epoch [8] Batch [40/123] Ltotal: 0.3965 | Ltask: 0.3224 | Ldecouple: 0.7415\
+Epoch [8] Batch [60/123] Ltotal: 0.3825 | Ltask: 0.3086 | Ldecouple: 0.7391\
+Epoch [8] Batch [80/123] Ltotal: 0.3791 | Ltask: 0.3052 | Ldecouple: 0.7394\
+Epoch [8] Batch [100/123] Ltotal: 0.3816 | Ltask: 0.3077 | Ldecouple: 0.7388\
+Epoch [8] Batch [120/123] Ltotal: 0.3827 | Ltask: 0.3088 | Ldecouple: 0.7390\
+Epoch [8/100] LR: 0.00029530 | Train Acc: 0.8874 | Ltotal: 0.3825 | Ltask: 0.3086 | Ldecouple: 0.7388\
+Val Accuracy: 0.7467\
+\'a0 Normal | Precision: 0.9303 | Recall: 0.6233\
+\'a0 Gangue | Precision: 0.7541 | Recall: 0.9100\
+\'a0 Anchor | Precision: 0.6291 | Recall: 0.7067\
+Epoch [9] Batch [20/123] Ltotal: 0.3910 | Ltask: 0.3172 | Ldecouple: 0.7377\
+Epoch [9] Batch [40/123] Ltotal: 0.3851 | Ltask: 0.3117 | Ldecouple: 0.7343\
+Epoch [9] Batch [60/123] Ltotal: 0.3930 | Ltask: 0.3196 | Ldecouple: 0.7334\
+Epoch [9] Batch [80/123] Ltotal: 0.3929 | Ltask: 0.3195 | Ldecouple: 0.7337\
+Epoch [9] Batch [100/123] Ltotal: 0.3880 | Ltask: 0.3146 | Ldecouple: 0.7344\
+Epoch [9] Batch [120/123] Ltotal: 0.3808 | Ltask: 0.3075 | Ldecouple: 0.7335\
+Epoch [9/100] LR: 0.00029406 | Train Acc: 0.8938 | Ltotal: 0.3790 | Ltask: 0.3057 | Ldecouple: 0.7335\
+Val Accuracy: 0.7933\
+\'a0 Normal | Precision: 0.9228 | Recall: 0.9567\
+\'a0 Gangue | Precision: 0.6333 | Recall: 0.9267\
+\'a0 Anchor | Precision: 0.9933 | Recall: 0.4967\
+Epoch [10] Batch [20/123] Ltotal: 0.3796 | Ltask: 0.3069 | Ldecouple: 0.7266\
+Epoch [10] Batch [40/123] Ltotal: 0.3942 | Ltask: 0.3214 | Ldecouple: 0.7280\
+Epoch [10] Batch [60/123] Ltotal: 0.3818 | Ltask: 0.3086 | Ldecouple: 0.7317\
+Epoch [10] Batch [80/123] Ltotal: 0.3768 | Ltask: 0.3036 | Ldecouple: 0.7322\
+Epoch [10] Batch [100/123] Ltotal: 0.3701 | Ltask: 0.2970 | Ldecouple: 0.7318\
+Epoch [10] Batch [120/123] Ltotal: 0.3694 | Ltask: 0.2962 | Ldecouple: 0.7324\
+Epoch [10/100] LR: 0.00029268 | Train Acc: 0.8989 | Ltotal: 0.3687 | Ltask: 0.2954 | Ldecouple: 0.7333\
+Val Accuracy: 0.7989\
+\'a0 Normal | Precision: 0.9444 | Recall: 0.7367\
+\'a0 Gangue | Precision: 0.7692 | Recall: 0.9000\
+\'a0 Anchor | Precision: 0.7238 | Recall: 0.7600\
+Epoch [11] Batch [20/123] Ltotal: 0.3356 | Ltask: 0.2636 | Ldecouple: 0.7206\
+Epoch [11] Batch [40/123] Ltotal: 0.3500 | Ltask: 0.2778 | Ldecouple: 0.7215\
+Epoch [11] Batch [60/123] Ltotal: 0.3551 | Ltask: 0.2829 | Ldecouple: 0.7222\
+Epoch [11] Batch [80/123] Ltotal: 0.3489 | Ltask: 0.2766 | Ldecouple: 0.7228\
+Epoch [11] Batch [100/123] Ltotal: 0.3443 | Ltask: 0.2721 | Ldecouple: 0.7221\
+Epoch [11] Batch [120/123] Ltotal: 0.3563 | Ltask: 0.2841 | Ldecouple: 0.7224\
+Epoch [11/100] LR: 0.00029116 | Train Acc: 0.9004 | Ltotal: 0.3594 | Ltask: 0.2872 | Ldecouple: 0.7225\
+Val Accuracy: 0.7678\
+\'a0 Normal | Precision: 0.9346 | Recall: 0.9533\
+\'a0 Gangue | Precision: 0.5983 | Recall: 0.9333\
+\'a0 Anchor | Precision: 0.9921 | Recall: 0.4167\
+Epoch [12] Batch [20/123] Ltotal: 0.3491 | Ltask: 0.2773 | Ldecouple: 0.7180\
+Epoch [12] Batch [40/123] Ltotal: 0.3525 | Ltask: 0.2807 | Ldecouple: 0.7179\
+Epoch [12] Batch [60/123] Ltotal: 0.3431 | Ltask: 0.2715 | Ldecouple: 0.7163\
+Epoch [12] Batch [80/123] Ltotal: 0.3411 | Ltask: 0.2694 | Ldecouple: 0.7168\
+Epoch [12] Batch [100/123] Ltotal: 0.3397 | Ltask: 0.2680 | Ldecouple: 0.7173\
+Epoch [12] Batch [120/123] Ltotal: 0.3414 | Ltask: 0.2697 | Ldecouple: 0.7170\
+Epoch [12/100] LR: 0.00028950 | Train Acc: 0.9035 | Ltotal: 0.3424 | Ltask: 0.2707 | Ldecouple: 0.7167\
+Val Accuracy: 0.8511\
+\'a0 Normal | Precision: 0.9246 | Recall: 0.9400\
+\'a0 Gangue | Precision: 0.7183 | Recall: 0.9267\
+\'a0 Anchor | Precision: 0.9904 | Recall: 0.6867\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.8511\
+Epoch [13] Batch [20/123] Ltotal: 0.3678 | Ltask: 0.2963 | Ldecouple: 0.7144\
+Epoch [13] Batch [40/123] Ltotal: 0.3362 | Ltask: 0.2644 | Ldecouple: 0.7176\
+Epoch [13] Batch [60/123] Ltotal: 0.3411 | Ltask: 0.2692 | Ldecouple: 0.7188\
+Epoch [13] Batch [80/123] Ltotal: 0.3363 | Ltask: 0.2645 | Ldecouple: 0.7182\
+Epoch [13] Batch [100/123] Ltotal: 0.3414 | Ltask: 0.2697 | Ldecouple: 0.7176\
+Epoch [13] Batch [120/123] Ltotal: 0.3337 | Ltask: 0.2621 | Ldecouple: 0.7165\
+Epoch [13/100] LR: 0.00028770 | Train Acc: 0.9060 | Ltotal: 0.3348 | Ltask: 0.2632 | Ldecouple: 0.7163\
+Val Accuracy: 0.8600\
+\'a0 Normal | Precision: 0.8920 | Recall: 0.9633\
+\'a0 Gangue | Precision: 0.7606 | Recall: 0.9000\
+\'a0 Anchor | Precision: 0.9729 | Recall: 0.7167\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.8600\
+Epoch [14] Batch [20/123] Ltotal: 0.3349 | Ltask: 0.2633 | Ldecouple: 0.7158\
+Epoch [14] Batch [40/123] Ltotal: 0.3367 | Ltask: 0.2652 | Ldecouple: 0.7145\
+Epoch [14] Batch [60/123] Ltotal: 0.3390 | Ltask: 0.2674 | Ldecouple: 0.7152\
+Epoch [14] Batch [80/123] Ltotal: 0.3352 | Ltask: 0.2638 | Ldecouple: 0.7140\
+Epoch [14] Batch [100/123] Ltotal: 0.3329 | Ltask: 0.2615 | Ldecouple: 0.7137\
+Epoch [14] Batch [120/123] Ltotal: 0.3308 | Ltask: 0.2595 | Ldecouple: 0.7135\
+Epoch [14/100] LR: 0.00028577 | Train Acc: 0.9060 | Ltotal: 0.3303 | Ltask: 0.2589 | Ldecouple: 0.7134\
+Val Accuracy: 0.9033\
+\'a0 Normal | Precision: 0.9351 | Recall: 0.9600\
+\'a0 Gangue | Precision: 0.8354 | Recall: 0.8967\
+\'a0 Anchor | Precision: 0.9481 | Recall: 0.8533\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.9033\
+Epoch [15] Batch [20/123] Ltotal: 0.3204 | Ltask: 0.2494 | Ldecouple: 0.7102\
+Epoch [15] Batch [40/123] Ltotal: 0.3346 | Ltask: 0.2633 | Ldecouple: 0.7125\
+Epoch [15] Batch [60/123] Ltotal: 0.3112 | Ltask: 0.2399 | Ldecouple: 0.7130\
+Epoch [15] Batch [80/123] Ltotal: 0.3225 | Ltask: 0.2512 | Ldecouple: 0.7121\
+Epoch [15] Batch [100/123] Ltotal: 0.3309 | Ltask: 0.2596 | Ldecouple: 0.7121\
+Epoch [15] Batch [120/123] Ltotal: 0.3277 | Ltask: 0.2565 | Ldecouple: 0.7118\
+Epoch [15/100] LR: 0.00028371 | Train Acc: 0.9075 | Ltotal: 0.3296 | Ltask: 0.2584 | Ldecouple: 0.7117\
+Val Accuracy: 0.8633\
+\'a0 Normal | Precision: 0.9293 | Recall: 0.9200\
+\'a0 Gangue | Precision: 0.7446 | Recall: 0.9233\
+\'a0 Anchor | Precision: 0.9697 | Recall: 0.7467\
+Epoch [16] Batch [20/123] Ltotal: 0.3038 | Ltask: 0.2327 | Ldecouple: 0.7108\
+Epoch [16] Batch [40/123] Ltotal: 0.2941 | Ltask: 0.2230 | Ldecouple: 0.7106\
+Epoch [16] Batch [60/123] Ltotal: 0.3099 | Ltask: 0.2388 | Ldecouple: 0.7115\
+Epoch [16] Batch [80/123] Ltotal: 0.3061 | Ltask: 0.2350 | Ldecouple: 0.7112\
+Epoch [16] Batch [100/123] Ltotal: 0.3138 | Ltask: 0.2428 | Ldecouple: 0.7104\
+Epoch [16] Batch [120/123] Ltotal: 0.3188 | Ltask: 0.2478 | Ldecouple: 0.7108\
+Epoch [16/100] LR: 0.00028151 | Train Acc: 0.9126 | Ltotal: 0.3182 | Ltask: 0.2471 | Ldecouple: 0.7107\
+Val Accuracy: 0.8789\
+\'a0 Normal | Precision: 0.9169 | Recall: 0.9567\
+\'a0 Gangue | Precision: 0.7822 | Recall: 0.9100\
+\'a0 Anchor | Precision: 0.9706 | Recall: 0.7700\
+Epoch [17] Batch [20/123] Ltotal: 0.3309 | Ltask: 0.2600 | Ldecouple: 0.7088\
+Epoch [17] Batch [40/123] Ltotal: 0.3199 | Ltask: 0.2490 | Ldecouple: 0.7085\
+Epoch [17] Batch [60/123] Ltotal: 0.3079 | Ltask: 0.2369 | Ldecouple: 0.7092\
+Epoch [17] Batch [80/123] Ltotal: 0.3060 | Ltask: 0.2351 | Ldecouple: 0.7092\
+Epoch [17] Batch [100/123] Ltotal: 0.3085 | Ltask: 0.2376 | Ldecouple: 0.7095\
+Epoch [17] Batch [120/123] Ltotal: 0.3092 | Ltask: 0.2383 | Ldecouple: 0.7094\
+Epoch [17/100] LR: 0.00027918 | Train Acc: 0.9118 | Ltotal: 0.3095 | Ltask: 0.2385 | Ldecouple: 0.7093\
+Val Accuracy: 0.8511\
+\'a0 Normal | Precision: 0.9106 | Recall: 0.9167\
+\'a0 Gangue | Precision: 0.7333 | Recall: 0.9167\
+\'a0 Anchor | Precision: 0.9686 | Recall: 0.7200\
+Epoch [18] Batch [20/123] Ltotal: 0.3010 | Ltask: 0.2303 | Ldecouple: 0.7070\
+Epoch [18] Batch [40/123] Ltotal: 0.2945 | Ltask: 0.2237 | Ldecouple: 0.7076\
+Epoch [18] Batch [60/123] Ltotal: 0.3015 | Ltask: 0.2307 | Ldecouple: 0.7080\
+Epoch [18] Batch [80/123] Ltotal: 0.3189 | Ltask: 0.2480 | Ldecouple: 0.7087\
+Epoch [18] Batch [100/123] Ltotal: 0.3175 | Ltask: 0.2466 | Ldecouple: 0.7086\
+Epoch [18] Batch [120/123] Ltotal: 0.3123 | Ltask: 0.2415 | Ldecouple: 0.7081\
+Epoch [18/100] LR: 0.00027673 | Train Acc: 0.9149 | Ltotal: 0.3097 | Ltask: 0.2389 | Ldecouple: 0.7080\
+Val Accuracy: 0.8678\
+\'a0 Normal | Precision: 0.9169 | Recall: 0.9567\
+\'a0 Gangue | Precision: 0.7598 | Recall: 0.9067\
+\'a0 Anchor | Precision: 0.9694 | Recall: 0.7400\
+Epoch [19] Batch [20/123] Ltotal: 0.3291 | Ltask: 0.2584 | Ldecouple: 0.7074\
+Epoch [19] Batch [40/123] Ltotal: 0.3189 | Ltask: 0.2481 | Ldecouple: 0.7085\
+Epoch [19] Batch [60/123] Ltotal: 0.3201 | Ltask: 0.2492 | Ldecouple: 0.7088\
+Epoch [19] Batch [80/123] Ltotal: 0.3148 | Ltask: 0.2438 | Ldecouple: 0.7093\
+Epoch [19] Batch [100/123] Ltotal: 0.3093 | Ltask: 0.2383 | Ldecouple: 0.7095\
+Epoch [19] Batch [120/123] Ltotal: 0.3148 | Ltask: 0.2438 | Ldecouple: 0.7099\
+Epoch [19/100] LR: 0.00027415 | Train Acc: 0.9101 | Ltotal: 0.3157 | Ltask: 0.2448 | Ldecouple: 0.7098\
+Val Accuracy: 0.7933\
+\'a0 Normal | Precision: 0.8550 | Recall: 0.9633\
+\'a0 Gangue | Precision: 0.6667 | Recall: 0.9133\
+\'a0 Anchor | Precision: 1.0000 | Recall: 0.5033\
+Epoch [20] Batch [20/123] Ltotal: 0.3369 | Ltask: 0.2655 | Ldecouple: 0.7144\
+Epoch [20] Batch [40/123] Ltotal: 0.3190 | Ltask: 0.2478 | Ldecouple: 0.7116\
+Epoch [20] Batch [60/123] Ltotal: 0.3166 | Ltask: 0.2455 | Ldecouple: 0.7111\
+Epoch [20] Batch [80/123] Ltotal: 0.3117 | Ltask: 0.2407 | Ldecouple: 0.7101\
+Epoch [20] Batch [100/123] Ltotal: 0.3163 | Ltask: 0.2453 | Ldecouple: 0.7100\
+Epoch [20] Batch [120/123] Ltotal: 0.3082 | Ltask: 0.2373 | Ldecouple: 0.7098\
+Epoch [20/100] LR: 0.00027145 | Train Acc: 0.9154 | Ltotal: 0.3092 | Ltask: 0.2382 | Ldecouple: 0.7098\
+Val Accuracy: 0.8711\
+\'a0 Normal | Precision: 0.8257 | Recall: 0.9633\
+\'a0 Gangue | Precision: 0.8411 | Recall: 0.9000\
+\'a0 Anchor | Precision: 0.9825 | Recall: 0.7500\
+Epoch [21] Batch [20/123] Ltotal: 0.2658 | Ltask: 0.1949 | Ldecouple: 0.7088\
+Epoch [21] Batch [40/123] Ltotal: 0.2896 | Ltask: 0.2189 | Ldecouple: 0.7071\
+Epoch [21] Batch [60/123] Ltotal: 0.2963 | Ltask: 0.2255 | Ldecouple: 0.7076\
+Epoch [21] Batch [80/123] Ltotal: 0.3005 | Ltask: 0.2297 | Ldecouple: 0.7073\
+Epoch [21] Batch [100/123] Ltotal: 0.2988 | Ltask: 0.2281 | Ldecouple: 0.7068\
+Epoch [21] Batch [120/123] Ltotal: 0.2960 | Ltask: 0.2253 | Ldecouple: 0.7064\
+Epoch [21/100] LR: 0.00026863 | Train Acc: 0.9202 | Ltotal: 0.2962 | Ltask: 0.2256 | Ldecouple: 0.7064\
+Val Accuracy: 0.9122\
+\'a0 Normal | Precision: 0.8799 | Recall: 0.9767\
+\'a0 Gangue | Precision: 0.9341 | Recall: 0.8500\
+\'a0 Anchor | Precision: 0.9286 | Recall: 0.9100\
+Best model saved: outputs/best_model.pth | Best Accuracy: 0.9122\
+Epoch [22] Batch [20/123] Ltotal: 0.2689 | Ltask: 0.1985 | Ldecouple: 0.7043\
+Epoch [22] Batch [40/123] Ltotal: 0.2890 | Ltask: 0.2185 | Ldecouple: 0.7051\
+Epoch [22] Batch [60/123] Ltotal: 0.2917 | Ltask: 0.2212 | Ldecouple: 0.7054\
+Epoch [22] Batch [80/123] Ltotal: 0.2913 | Ltask: 0.2208 | Ldecouple: 0.7051\
+Epoch [22] Batch [100/123] Ltotal: 0.2915 | Ltask: 0.2210 | Ldecouple: 0.7050\
+Epoch [22] Batch [120/123] Ltotal: 0.2871 | Ltask: 0.2165 | Ldecouple: 0.7051\
+Epoch [22/100] LR: 0.00026569 | Train Acc: 0.9238 | Ltotal: 0.2870 | Ltask: 0.2165 | Ldecouple: 0.7050\
+Val Accuracy: 0.8867\
+\'a0 Normal | Precision: 0.9114 | Recall: 0.9600\
+\'a0 Gangue | Precision: 0.8090 | Recall: 0.9033\
+\'a0 Anchor | Precision: 0.9598 | Recall: 0.7967\
+Epoch [23] Batch [20/123] Ltotal: 0.2804 | Ltask: 0.2100 | Ldecouple: 0.7039\
+Epoch [23] Batch [40/123] Ltotal: 0.2649 | Ltask: 0.1945 | Ldecouple: 0.7037\
+Epoch [23] Batch [60/123] Ltotal: 0.2646 | Ltask: 0.1942 | Ldecouple: 0.7040\
+Epoch [23] Batch [80/123] Ltotal: 0.2764 | Ltask: 0.2059 | Ldecouple: 0.7046\
+Epoch [23] Batch [100/123] Ltotal: 0.2790 | Ltask: 0.2084 | Ldecouple: 0.7053\
+Epoch [23] Batch [120/123] Ltotal: 0.2893 | Ltask: 0.2188 | Ldecouple: 0.7050\
+Epoch [23/100] LR: 0.00026264 | Train Acc: 0.9200 | Ltotal: 0.2884 | Ltask: 0.2179 | Ldecouple: 0.7049\
+Val Accuracy: 0.8789\
+\'a0 Normal | Precision: 0.9286 | Recall: 0.9533\
+\'a0 Gangue | Precision: 0.7731 | Recall: 0.9200\
+\'a0 Anchor | Precision: 0.9745 | Recall: 0.7633\
+Epoch [24] Batch [20/123] Ltotal: 0.2805 | Ltask: 0.2102 | Ldecouple: 0.7033\
+Epoch [24] Batch [40/123] Ltotal: 0.2740 | Ltask: 0.2037 | Ldecouple: 0.7033\
+Epoch [24] Batch [60/123] Ltotal: 0.2755 | Ltask: 0.2052 | Ldecouple: 0.7035\
+Epoch [24] Batch [80/123] Ltotal: 0.2820 | Ltask: 0.2116 | Ldecouple: 0.7037\
+Epoch [24] Batch [100/123] Ltotal: 0.2814 | Ltask: 0.2110 | Ldecouple: 0.7039\
+Epoch [24] Batch [120/123] Ltotal: 0.2842 | Ltask: 0.2138 | Ldecouple: 0.7037\
+Epoch [24/100] LR: 0.00025948 | Train Acc: 0.9202 | Ltotal: 0.2856 | Ltask: 0.2152 | Ldecouple: 0.7038\
+Val Accuracy: 0.8400\
+\'a0 Normal | Precision: 0.8864 | Recall: 0.8067\
+\'a0 Gangue | Precision: 0.7303 | Recall: 0.9567\
+\'a0 Anchor | Precision: 0.9701 | Recall: 0.7567\
+Epoch [25] Batch [20/123] Ltotal: 0.2729 | Ltask: 0.2026 | Ldecouple: 0.7026\
+Epoch [25] Batch [40/123] Ltotal: 0.2838 | Ltask: 0.2134 | Ldecouple: 0.7038\
+Epoch [25] Batch [60/123] Ltotal: 0.2678 | Ltask: 0.1974 | Ldecouple: 0.7037\
+Epoch [25] Batch [80/123] Ltotal: 0.2695 | Ltask: 0.1992 | Ldecouple: 0.7032\
+Epoch [25] Batch [100/123] Ltotal: 0.2724 | Ltask: 0.2020 | Ldecouple: 0.7036\
+Epoch [25] Batch [120/123] Ltotal: 0.2715 | Ltask: 0.2012 | Ldecouple: 0.7036\
+Epoch [25/100] LR: 0.00025621 | Train Acc: 0.9240 | Ltotal: 0.2725 | Ltask: 0.2021 | Ldecouple: 0.7036\
+Val Accuracy: 0.8133\
+\'a0 Normal | Precision: 0.9212 | Recall: 0.8967\
+\'a0 Gangue | Precision: 0.6842 | Recall: 0.9100\
+\'a0 Anchor | Precision: 0.9091 | Recall: 0.6333\
+Epoch [26] Batch [20/123] Ltotal: 0.2988 | Ltask: 0.2282 | Ldecouple: 0.7054\
+Epoch [26] Batch [40/123] Ltotal: 0.2845 | Ltask: 0.2140 | Ldecouple: 0.7041\
+Epoch [26] Batch [60/123] Ltotal: 0.2857 | Ltask: 0.2153 | Ldecouple: 0.7042\
+Epoch [26] Batch [80/123] Ltotal: 0.2915 | Ltask: 0.2210 | Ldecouple: 0.7047\
+Epoch [26] Batch [100/123] Ltotal: 0.2881 | Ltask: 0.2177 | Ldecouple: 0.7043\
+Epoch [26] Batch [120/123] Ltotal: 0.2807 | Ltask: 0.2103 | Ldecouple: 0.7039\
+Epoch [26/100] LR: 0.00025284 | Train Acc: 0.9253 | Ltotal: 0.2783 | Ltask: 0.2080 | Ldecouple: 0.7038\
+Val Accuracy: 0.8867\
+\'a0 Normal | Precision: 0.8816 | Recall: 0.9433\
+\'a0 Gangue | Precision: 0.8410 | Recall: 0.9167\
+\'a0 Anchor | Precision: 0.9524 | Recall: 0.8000\
+Epoch [27] Batch [20/123] Ltotal: 0.2534 | Ltask: 0.1834 | Ldecouple: 0.7006\
+Epoch [27] Batch [40/123] Ltotal: 0.2561 | Ltask: 0.1860 | Ldecouple: 0.7010\
+Epoch [27] Batch [60/123] Ltotal: 0.2616 | Ltask: 0.1914 | Ldecouple: 0.7017\
+Epoch [27] Batch [80/123] Ltotal: 0.2723 | Ltask: 0.2021 | Ldecouple: 0.7024\
+Epoch [27] Batch [100/123] Ltotal: 0.2763 | Ltask: 0.2061 | Ldecouple: 0.7025\
+Epoch [27] Batch [120/123] Ltotal: 0.2737 | Ltask: 0.2035 | Ldecouple: 0.7026\
+Epoch [27/100] LR: 0.00024937 | Train Acc: 0.9281 | Ltotal: 0.2716 | Ltask: 0.2013 | Ldecouple: 0.7025\
+Val Accuracy: 0.8856\
+\'a0 Normal | Precision: 0.8831 | Recall: 0.9567\
+\'a0 Gangue | Precision: 0.8223 | Recall: 0.9100\
+\'a0 Anchor | Precision: 0.9753 | Recall: 0.7900\
+Epoch [28] Batch [20/123] Ltotal: 0.2652 | Ltask: 0.1951 | Ldecouple: 0.7009\
+Epoch [28] Batch [40/123] Ltotal: 0.2784 | Ltask: 0.2082 | Ldecouple: 0.7023\
+Epoch [28] Batch [60/123] Ltotal: 0.2709 | Ltask: 0.2006 | Ldecouple: 0.7026\
+Epoch [28] Batch [80/123] Ltotal: 0.2747 | Ltask: 0.2044 | Ldecouple: 0.7030\
+Epoch [28] Batch [100/123] Ltotal: 0.2742 | Ltask: 0.2040 | Ldecouple: 0.7027\
+Epoch [28] Batch [120/123] Ltotal: 0.2711 | Ltask: 0.2008 | Ldecouple: 0.7023\
+Epoch [28/100] LR: 0.00024579 | Train Acc: 0.9281 | Ltotal: 0.2727 | Ltask: 0.2025 | Ldecouple: 0.7022\
+Val Accuracy: 0.8678\
+\'a0 Normal | Precision: 0.8516 | Recall: 0.9567\
+\'a0 Gangue | Precision: 0.8041 | Recall: 0.9167\
+\'a0 Anchor | Precision: 0.9910 | Recall: 0.7300\
+Epoch [29] Batch [20/123] Ltotal: 0.2608 | Ltask: 0.1905 | Ldecouple: 0.7026\
+Epoch [29] Batch [40/123] Ltotal: 0.2593 | Ltask: 0.1892 | Ldecouple: 0.7012\
+Epoch [29] Batch [60/123] Ltotal: 0.2500 | Ltask: 0.1799 | Ldecouple: 0.7009\
+Epoch [29] Batch [80/123] Ltotal: 0.2604 | Ltask: 0.1903 | Ldecouple: 0.7008\
+Epoch [29] Batch [100/123] Ltotal: 0.2613 | Ltask: 0.1912 | Ldecouple: 0.7013\
+Epoch [29] Batch [120/123] Ltotal: 0.2588 | Ltask: 0.1886 | Ldecouple: 0.7014\
+Epoch [29/100] LR: 0.00024213 | Train Acc: 0.9281 | Ltotal: 0.2597 | Ltask: 0.1895 | Ldecouple: 0.7014\
+Val Accuracy: 0.8611\
+\'a0 Normal | Precision: 0.9038 | Recall: 0.9400\
+\'a0 Gangue | Precision: 0.7514 | Recall: 0.9267\
+\'a0 Anchor | Precision: 0.9862 | Recall: 0.7167\
+Epoch [30] Batch [20/123] Ltotal: 0.2797 | Ltask: 0.2095 | Ldecouple: 0.7012\
+Epoch [30] Batch [40/123] Ltotal: 0.2611 | Ltask: 0.1907 | Ldecouple: 0.7036\
+Epoch [30] Batch [60/123] Ltotal: 0.2520 | Ltask: 0.1815 | Ldecouple: 0.7042\
+Epoch [30] Batch [80/123] Ltotal: 0.2637 | Ltask: 0.1933 | Ldecouple: 0.7043\
+Epoch [30] Batch [100/123] Ltotal: 0.2710 | Ltask: 0.2006 | Ldecouple: 0.7041\
+Epoch [30] Batch [120/123] Ltotal: 0.2694 | Ltask: 0.1989 | Ldecouple: 0.7046\
+Epoch [30/100] LR: 0.00023837 | Train Acc: 0.9261 | Ltotal: 0.2701 | Ltask: 0.1996 | Ldecouple: 0.7046\
+Val Accuracy: 0.8722\
+\'a0 Normal | Precision: 0.8571 | Recall: 0.9600\
+\'a0 Gangue | Precision: 0.8168 | Recall: 0.9067\
+\'a0 Anchor | Precision: 0.9740 | Recall: 0.7500\
+Epoch [31] Batch [20/123] Ltotal: 0.2925 | Ltask: 0.2219 | Ldecouple: 0.7055\
+Epoch [31] Batch [40/123] Ltotal: 0.2751 | Ltask: 0.2046 | Ldecouple: 0.7052\
+Epoch [31] Batch [60/123] Ltotal: 0.2695 | Ltask: 0.1990 | Ldecouple: 0.7048\
+Epoch [31] Batch [80/123] Ltotal: 0.2679 | Ltask: 0.1975 | Ldecouple: 0.7040\
+Epoch [31] Batch [100/123] Ltotal: 0.2644 | Ltask: 0.1940 | Ldecouple: 0.7037\
+Epoch [31] Batch [120/123] Ltotal: 0.2612 | Ltask: 0.1909 | Ldecouple: 0.7033\
+Epoch [31/100] LR: 0.00023453 | Train Acc: 0.9276 | Ltotal: 0.2600 | Ltask: 0.1897 | Ldecouple: 0.7032\
+Val Accuracy: 0.8656\
+\'a0 Normal | Precision: 0.8609 | Recall: 0.9700\
+\'a0 Gangue | Precision: 0.7925 | Recall: 0.9167\
+\'a0 Anchor | Precision: 0.9907 | Recall: 0.7100\
+Epoch [32] Batch [20/123] Ltotal: 0.2776 | Ltask: 0.2074 | Ldecouple: 0.7023\
+Epoch [32] Batch [40/123] Ltotal: 0.2594 | Ltask: 0.1892 | Ldecouple: 0.7016\
+Epoch [32] Batch [60/123] Ltotal: 0.2526 | Ltask: 0.1825 | Ldecouple: 0.7010\
+Epoch [32] Batch [80/123] Ltotal: 0.2481 | Ltask: 0.1780 | Ldecouple: 0.7009\
+Epoch [32] Batch [100/123] Ltotal: 0.2471 | Ltask: 0.1770 | Ldecouple: 0.7008\
+Epoch [32] Batch [120/123] Ltotal: 0.2541 | Ltask: 0.1840 | Ldecouple: 0.7010\
+Epoch [32/100] LR: 0.00023061 | Train Acc: 0.9347 | Ltotal: 0.2541 | Ltask: 0.1840 | Ldecouple: 0.7011\
+Val Accuracy: 0.8644\
+\'a0 Normal | Precision: 0.8534 | Recall: 0.9700\
+\'a0 Gangue | Precision: 0.7982 | Recall: 0.9100\
+\'a0 Anchor | Precision: 0.9862 | Recall: 0.7133\
+Epoch [33] Batch [20/123] Ltotal: 0.2181 | Ltask: 0.1478 | Ldecouple: 0.7025\
+Epoch [33] Batch [40/123] Ltotal: 0.2463 | Ltask: 0.1761 | Ldecouple: 0.7026\
+Epoch [33] Batch [60/123] Ltotal: 0.2413 | Ltask: 0.1710 | Ldecouple: 0.7025\
+Epoch [33] Batch [80/123] Ltotal: 0.2433 | Ltask: 0.1731 | Ldecouple: 0.7018\
+Epoch [33] Batch [100/123] Ltotal: 0.2399 | Ltask: 0.1698 | Ldecouple: 0.7016\
+Epoch [33] Batch [120/123] Ltotal: 0.2461 | Ltask: 0.1759 | Ldecouple: 0.7017\
+Epoch [33/100] LR: 0.00022660 | Train Acc: 0.9314 | Ltotal: 0.2471 | Ltask: 0.1769 | Ldecouple: 0.7017\
+Val Accuracy: 0.8589\
+\'a0 Normal | Precision: 0.8818 | Recall: 0.9200\
+\'a0 Gangue | Precision: 0.7652 | Recall: 0.9233\
+\'a0 Anchor | Precision: 0.9778 | Recall: 0.7333\
+Epoch [34] Batch [20/123] Ltotal: 0.2079 | Ltask: 0.1378 | Ldecouple: 0.7017\
+Epoch [34] Batch [40/123] Ltotal: 0.2132 | Ltask: 0.1431 | Ldecouple: 0.7010\
+Epoch [34] Batch [60/123] Ltotal: 0.2306 | Ltask: 0.1605 | Ldecouple: 0.7009\
+Epoch [34] Batch [80/123] Ltotal: 0.2421 | Ltask: 0.1720 | Ldecouple: 0.7014\
+Epoch [34] Batch [100/123] Ltotal: 0.2499 | Ltask: 0.1797 | Ldecouple: 0.7015\
+Epoch [34] Batch [120/123] Ltotal: 0.2461 | Ltask: 0.1759 | Ldecouple: 0.7017\
+Epoch [34/100] LR: 0.00022252 | Train Acc: 0.9365 | Ltotal: 0.2464 | Ltask: 0.1762 | Ldecouple: 0.7017\
+Val Accuracy: 0.8489\
+\'a0 Normal | Precision: 0.8504 | Recall: 0.9667\
+\'a0 Gangue | Precision: 0.7673 | Recall: 0.9233\
+\'a0 Anchor | Precision: 0.9949 | Recall: 0.6567\
+Epoch [35] Batch [20/123] Ltotal: 0.2661 | Ltask: 0.1959 | Ldecouple: 0.7017\
+Epoch [35] Batch [40/123] Ltotal: 0.2374 | Ltask: 0.1672 | Ldecouple: 0.7024\
+Epoch [35] Batch [60/123] Ltotal: 0.2415 | Ltask: 0.1713 | Ldecouple: 0.7024\
+Epoch [35] Batch [80/123] Ltotal: 0.2352 | Ltask: 0.1650 | Ldecouple: 0.7022\
+Epoch [35] Batch [100/123] Ltotal: 0.2390 | Ltask: 0.1688 | Ldecouple: 0.7017\
+Epoch [35] Batch [120/123] Ltotal: 0.2437 | Ltask: 0.1736 | Ldecouple: 0.7015\
+Epoch [35/100] LR: 0.00021837 | Train Acc: 0.9360 | Ltotal: 0.2472 | Ltask: 0.1771 | Ldecouple: 0.7015\
+Val Accuracy: 0.8344\
+\'a0 Normal | Precision: 0.7940 | Recall: 0.9767\
+\'a0 Gangue | Precision: 0.7896 | Recall: 0.9133\
+\'a0 Anchor | Precision: 1.0000 | Recall: 0.6133\
+Epoch [36] Batch [20/123] Ltotal: 0.2416 | Ltask: 0.1715 | Ldecouple: 0.7014\
+Epoch [36] Batch [40/123] Ltotal: 0.2414 | Ltask: 0.1714 | Ldecouple: 0.7007\
+Epoch [36] Batch [60/123] Ltotal: 0.2406 | Ltask: 0.1706 | Ldecouple: 0.7006\
+Epoch [36] Batch [80/123] Ltotal: 0.2460 | Ltask: 0.1760 | Ldecouple: 0.7006\
+Epoch [36] Batch [100/123] Ltotal: 0.2446 | Ltask: 0.1746 | Ldecouple: 0.7005\
+Epoch [36] Batch [120/123] Ltotal: 0.2414 | Ltask: 0.1714 | Ldecouple: 0.7005\
+Epoch [36/100] LR: 0.00021415 | Train Acc: 0.9347 | Ltotal: 0.2411 | Ltask: 0.1711 | Ldecouple: 0.7005\
+Val Accuracy: 0.8456\
+\'a0 Normal | Precision: 0.7804 | Recall: 0.9833\
+\'a0 Gangue | Precision: 0.8349 | Recall: 0.8767\
+\'a0 Anchor | Precision: 0.9807 | Recall: 0.6767\
+Early stopping triggered at epoch 36. Best Accuracy: 0.9122\
+Training finished. Best Accuracy: 0.9122\
+Best checkpoint: outputs/best_model.pth\
+\'a0*\'a0 Terminal will be reused by tasks, press any key to close it.\'a0\'94\
+}

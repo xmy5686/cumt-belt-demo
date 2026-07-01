@@ -1,0 +1,14 @@
+# 忽略 Python 虚拟环境
+.venv/
+venv/
+ENV/
+
+# 忽略所有 PyTorch 模型权重文件和输出目录
+*.pth
+*.pkl
+outputs/
+outputs_smoke*/
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
